@@ -1,0 +1,32 @@
+name: Publish HarnessCloud
+on:
+  push:
+    branches: [main]
+    paths: ['publish/version.txt', '.github/workflows/release.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Assemble and verify release files
+        run: |
+          version=$(cat publish/version.txt)
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          echo "VERSION=$version" >> "$GITHUB_ENV"
+          cd "publish/$version"
+          for name in Setup.exe Source.zip; do
+            cat "$name".part* > "HarnessCloud-$version-$name"
+          done
+          sha256sum --strict -c checksums.txt
+          sha256sum --strict -c source.sha256
+      - name: Publish stable release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd "publish/$VERSION"
+          gh release create "v$VERSION" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --latest --title "HarnessCloud $VERSION" --notes-file notes.md "HarnessCloud-$VERSION-Setup.exe" "HarnessCloud-$VERSION-Update.exe" "HarnessCloud-$VERSION-Source.zip" checksums.txt
