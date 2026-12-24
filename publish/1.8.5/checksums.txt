@@ -1,0 +1,2 @@
+b8329ce807a8d23af838a4b07fe659854d5c19297dfd0fd01c1ac276d64185f3  HarnessCloud-1.8.5-Setup.exe
+0f9f5f35af21f4736c08d9ed27bdd93f11e0fe09e0d6643049dc3e1334ef7586  HarnessCloud-1.8.5-Update.exe
