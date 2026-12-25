@@ -3,7 +3,7 @@
 # 🎬 HarnessCloud Studio
 
 **Автоматическая нарезка длинных видео и стримов в вертикальный формат 9:16**
-*Shorts · Reels · TikTok — с караоке-субтитрами, баннерами, Telegram-ботом и автопостингом в Instagram Reels*
+*Shorts · Reels · TikTok — с караоке-субтитрами, баннерами, Telegram-ботом и автопостингом в Instagram Reels, TikTok, YouTube Shorts*
 
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-GPLv3-blue?style=for-the-badge)](LICENSE)
