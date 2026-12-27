@@ -1,0 +1,2 @@
+9f30fa2625d738da8ffd39b8a472617a7887785c1f0124e22c9eb1299b7e2b60  HarnessCloud-2.0.0-Update.exe
+eadfb5573736c6deba75e1c6cc795e45a5fd2e1be91e5624812ee3d97814ad56  HarnessCloud-2.0.0-Setup.exe
