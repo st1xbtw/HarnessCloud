@@ -1,0 +1,2 @@
+c7ac359207eb73a9bd1449c33692fcdc220f58d422d01a6cf74eace6510ec520  HarnessCloud-3.0.0-Setup.exe
+88bdb471f1a3abe3474cf97af436fafe06abbc46bcb88cb5f7837ec5fd26ac4a  HarnessCloud-3.0.0-Update.exe

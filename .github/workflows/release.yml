@@ -29,4 +29,6 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           cd "publish/$VERSION"
-          gh release create "v$VERSION" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --latest --title "HarnessCloud $VERSION" --notes-file notes.md "HarnessCloud-$VERSION-Setup.exe" "HarnessCloud-$VERSION-Update.exe" "HarnessCloud-$VERSION-Source.zip" checksums.txt
+          display="$VERSION"
+          if [ "$VERSION" = "3.0.0" ]; then display=3.0; fi
+          gh release create "v$VERSION" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --latest --title "HarnessCloud v$display" --notes-file notes.md "HarnessCloud-$VERSION-Setup.exe" "HarnessCloud-$VERSION-Update.exe" "HarnessCloud-$VERSION-Source.zip" checksums.txt
